@@ -1,55 +1,27 @@
-# Prerequisites
-*.d
-
-# Object files
-*.o
-*.ko
+# Compiled binaries & object files
+*.exe
+*.dll
+*.lib
 *.obj
-*.elf
-
-# Linker output
+*.o
+*.pdb
 *.ilk
-*.map
 *.exp
 
-# Precompiled Headers
-*.gch
-*.pch
+# Generated compiler assembly output
+out.s
 
-# Libraries
-*.lib
-*.a
-*.la
-*.lo
+# Pulse runtime state, config, logs, and reports
+pulse_config.ini
+pulse_state.dat
+pulse_vault.log
+pulse_drivers.txt
+pulse_trace.log
+pulse_ui_debug.log
+pulse_gui_run.txt
+*.log
 
-# Shared objects (inc. Windows DLLs)
-*.dll
-*.so
-*.so.*
-*.dylib
-
-# Executables
-*.exe
-*.out
-*.app
-*.i*86
-*.x86_64
-*.hex
-
-# Debug files
-*.dSYM/
-*.su
-*.idb
-*.pdb
-
-# Kernel Module Compile Results
-*.mod*
-*.cmd
-.tmp_versions/
-modules.order
-Module.symvers
-Mkfile.old
-dkms.conf
-
-# debug information files
-*.dwo
+# Local master / scratch copies (optional)
+*_master.*
+*.bak
+*.tmp
